@@ -1,43 +1,46 @@
 # Frontend Bootcamp Assignments
 
-# ⛅ Skycast – Weather App
+## Skycast – Weather App
 
-A React weather app built for **Project 4 (Final)** of the Frontend Web Development Bootcamp.
+A React weather application developed for Project 4 (Final) of the Frontend Web Development Bootcamp.
 
-Search any city, see current conditions and a 5-day forecast, and save favourite cities.
-
-**Live demo:** Add your Vercel or Netlify link here.
-
-## Screenshots
-
-Add screenshots of Home, Details and Favourites (mobile and desktop) in a `/screenshots` folder.
+Search for any city, view current weather conditions and a 5-day forecast, and save favourite cities.
 
 ## Features
 
-- Controlled search form with debounced live search (Open-Meteo Geocoding API).
-- Responsive result cards with flag image, region and live temperature.
-- Details page (`/city/:id`) with current weather and a 5-day forecast.
-- Loading spinners, friendly error messages and empty states.
-- Add/remove favourites from cards and the details page, saved in `localStorage`.
-- Navbar with active-link styling, footer and a 404 page.
-- Dark mode toggle (saved to `localStorage`), accessible markup, responsive from 320px.
+- City search using Open-Meteo Geocoding API.
+- Responsive weather result cards.
+- Current weather information.
+- Five-day weather forecast.
+- Favourite cities saved in localStorage.
+- Dark mode toggle.
+- Responsive user interface.
+- Loading indicators and error handling.
+- Navigation using React Router.
 
-## Tech Stack
+## Technologies Used
 
-React 18 · Vite · React Router v6 · Context API · Open-Meteo (no API key needed).
+- React 18
+- Vite
+- JavaScript
+- CSS
+- React Router v6
+- Context API
+- Open-Meteo API
+- Git and GitHub
 
-## Setup
+## Installation and Setup
 
 ```bash
 npm install
 npm run dev
-npm run build
 ```
 
-## Deployment
+To build the production version:
 
-- **Vercel:** `vercel.json` rewrites all routes to `index.html`, so refreshing `/city/123` works.
-- **Netlify:** `public/_redirects` does the same.
+```bash
+npm run build
+```
 
 ## Project Structure
 
@@ -50,9 +53,9 @@ src/
   pages/
 ```
 
-## What I Learned
+## Learning Outcomes
 
-This project helped me understand React components, custom hooks, routing, asynchronous data fetching and deployment. It also improved my understanding of state management using Context API and browser local storage.
+This project strengthened my understanding of React components, state management, custom hooks, routing, API integration, asynchronous data fetching and application deployment.
 
 ## Author
 
