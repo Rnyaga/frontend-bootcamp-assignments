@@ -2,3 +2,19 @@ node_modules
 dist
 .DS_Store
 *.log
+# Visual Studio temporary files
+.vs/
+
+# Node modules
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+# R history files
+.Rhistory
+.RData
