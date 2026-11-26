@@ -1,8 +1,7 @@
-# Frontend Bootcamp Assignments
-
+# React project
 ## Skycast – Weather App
 
-A React weather application developed for Project 4 (Final) of the Frontend Web Development Bootcamp.
+A React weather application.
 
 Search for any city, view current weather conditions and a 5-day forecast, and save favourite cities.
 
@@ -52,10 +51,6 @@ src/
   hooks/
   pages/
 ```
-
-## Learning Outcomes
-
-This project strengthened my understanding of React components, state management, custom hooks, routing, API integration, asynchronous data fetching and application deployment.
 
 ## Author
 
